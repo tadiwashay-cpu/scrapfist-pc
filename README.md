@@ -6,7 +6,7 @@ A third-person brawler with fights, kill races and car derbies. Play against bot
 
 ![Scrapfist](picture.png)
 
-## [Download Scrapfist 1.8.0 for Windows](https://github.com/tadiwashay-cpu/scrapfist-pc/raw/main/Scrapfist-v1.8.0-Windows.zip) (104 MB)
+## [Download Scrapfist 1.9.0 for Windows](https://github.com/tadiwashay-cpu/scrapfist-pc/raw/main/Scrapfist-v1.9.0-Windows.zip) (105 MB)
 
 1. Right-click the zip, choose **Extract All**, and open the new folder.
 2. Double-click **Scrapfist.exe**. There is nothing to install.
@@ -15,7 +15,7 @@ A third-person brawler with fights, kill races and car derbies. Play against bot
 
 Needs 64-bit Windows 10 or 11. Keyboard and mouse or a controller.
 
-## [Download Scrapfist 1.8.0 for Android](https://github.com/tadiwashay-cpu/scrapfist-pc/raw/main/scrapfist-v1.8.0.apk) (102 MB)
+## [Download Scrapfist 1.9.0 for Android](https://github.com/tadiwashay-cpu/scrapfist-pc/raw/main/scrapfist-v1.9.0.apk) (103 MB)
 
 Open the file on your phone and press **Install**. If it asks, allow your browser to install apps. Needs Android 7 or newer; 4 GB of memory or more is best.
 
