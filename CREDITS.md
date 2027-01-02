@@ -10,7 +10,7 @@
   and `tools/blender/build_props.py`.
 - **Sound effects**: synthesised at startup by `src/autoload/audio.gd`.
 - **Weapon sounds** (`assets/audio/sfx`: nail, blast, thoonk, flame, fire, hiss,
-  saw, hum): original, synthesised by `tools/fx/build_shots.py`.
+  saw, hum, gunshot, burst, shotgun): original, synthesised by `tools/fx/build_shots.py`.
 - **Effect textures** (`assets/fx/`: smoke, fire, flashes, cracks): drawn in
   code by `tools/fx/build_fx.py`; colour table by `tools/fx/build_grade.py`.
 - **Coins** (`assets/props/coins.glb`, `assets/ui/coins/`): modelled in code by
@@ -164,3 +164,5 @@ Add every downloaded or generated asset here with its source and licence.
 - **Flames** (`assets/fx/flame.png`) from the owner's *FX pack: fire effects* (PolyOne) and
   **slash streaks** (`assets/fx/slash.png`) from the owner's *Free Slash VFX (URP)*, both Unity
   packages: reworked pictures inside the game only, the packages are never passed on.
+- **Video recording** in photo mode: *minih264* and *minimp4* by lieff and contributors (CC0, public domain),
+  built into `addons/video_writer` from `tools/video`.
